@@ -1,0 +1,33 @@
+# Backend - Maven
+backend/target/
+backend/.mvn/
+backend/*.iml
+
+# Backend - IDE
+backend/.idea/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Frontend - Dependencies
+frontend/node_modules/
+
+# Frontend - Build
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
